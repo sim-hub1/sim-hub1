@@ -1,3 +1,6 @@
+
+<img width="1900" height="836" alt="keyboard gif" src="https://github.com/user-attachments/assets/fb641d36-dc07-4647-bece-acc02b8d87f0" />
+
 ## Hi there 👋
 
 <!--
